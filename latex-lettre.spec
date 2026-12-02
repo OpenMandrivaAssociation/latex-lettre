@@ -1,6 +1,6 @@
 Name: 		latex-lettre
 Version: 	2.346
-Release: 	3
+Release: 	4
 Summary: 	Letters and faxes in French
 License: 	LPPL
 Group: 		Publishing
